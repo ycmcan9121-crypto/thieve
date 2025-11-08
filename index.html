@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>도망자 추격전 (The Fugitive Chase)</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="score-board">점수: <span id="current-score">0</span></div>
+
+        <button id="wardrobe-btn">👚 옷장</button>
+
+        <div id="wardrobe-menu" class="hidden">
+            <h3>캐릭터 꾸미기</h3>
+            
+            <div class="selection-group">
+                <label>캐릭터 선택:</label>
+                <button id="char-male" class="char-btn active">하찮은 남자사람</button>
+                <button id="char-female" class="char-btn">하찮은 여자사람</button>
+            </div>
+            
+            <div class="color-picker">
+                <label>상의 색상:</label>
+                <input type="color" id="clothes-color" value="#4CAF50">
+            </div>
+            <div class="color-picker">
+                <label>악세사리 색상:</label>
+                <input type="color" id="accessory-color" value="#FFD700">
+            </div>
+            
+            <button id="close-wardrobe">닫기</button>
+        </div>
+        
+        </div>
+
+    <script src="sketch.js"></script>
+</body>
+</html>
